@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography-50775641.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/show-hn-zkgolf-competitive-optimization-of-formally-verified-circuits-48763246.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -19,25 +25,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/claude-still-falls-for-old-jailbreak-exploits-50764475.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/rare-books-destroyed-in-truck-crash-upending-oakland-mans-future-50764364.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/caddy-pqc-disabling-256-bit-ecc-using-p-384-lets-encrypt-cert-50769564.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/building-z86-lessons-from-implementing-an-out-of-order-x86-cpu-on-fpga-50729878.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/qe-qwen38-flash-next-wrote-its-own-inference-engine-2x-llamacpp-50774037.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -49,43 +37,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/make-me-a-million-bench-a-benchmark-where-ais-build-companies-in-the-real-world-50769052.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/minimax-m4-benchmarks-on-artificial-analysis-50766453.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/postgres-transactions-are-a-distributed-systems-superpower-48765639.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/how-to-find-and-upgrade-ssh-and-pgp-keys-using-p256-ed25519-and-curve25519-50767789.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/terraform-industries-market-expansion-strategy-50770216.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/wax-a-user-friendly-syntax-for-webassembly-50761885.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/openais-matrix-multiplication-paper-solved-a-harder-problem-in-computer-science-50767519.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/drop-the-ffn-a-column-attention-transformer-for-tinystories-50772813.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -97,31 +55,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/openai-smooth-four-dimensional-poincaré-conjecture-disproved-pdf-50769342.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/acute-effects-of-fasting-on-cognitive-performance-a-systematic-review-50763966.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/darling-steam-webkit-and-the-road-to-mac-os-9-50764816.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/pipedream-cybersecurity-incident-50770684.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/boris-and-tibo-silicon-valley-embraces-the-franchise-player-50739109.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/13-years-data-fuels-nasas-prithvi-ai-model-50735798.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -145,13 +79,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/the-spectrum-between-coding-and-vibe-coding-50763084.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/show-hn-post-quantum-secure-boot-for-the-esp32-and-pico-2-50772972.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/cleanyourtv-remove-ads-and-bloat-from-android-tv-and-google-tv-50762368.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/just-know-stuff-or-how-to-achieve-success-in-a-machine-learning-phd-2023-50773386.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/exercise-may-increase-muscle-size-primarily-by-reducing-protein-breakdown-50773964.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -169,7 +109,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/rust-game-is-being-rewritten-in-c-50765213.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/reinforcement-learning-from-verifiable-rewards-ebook-50773827.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -187,7 +127,31 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/i-just-heard-from-a-reliable-source-that-ecc-p-256-was-broken-50767100.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/making-cement-in-seconds-just-needs-a-big-microwave-50723145.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/freehand-50770612.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/yes-p-256-is-probably-cooked-50775795.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/openemr-electronic-health-record-platform-under-siege-50772881.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/google-rushed-to-swap-chrome-p-256-key-11-days-before-nsa-ai-crypto-warning-50775498.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -199,13 +163,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/into-which-trinitarian-heresy-hath-ye-fallen-50764235.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/show-hn-weavon-9993-pandoc-in-93-mb-of-rust-15-50x-faster-pdf-without-tex-50762625.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/openssh-switch-default-key-type-generated-to-ecdsa-nistp384-50772977.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -217,13 +175,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/forms-at-us-banks-sending-hashed-data-including-ssns-to-x-or-reddit-50759957.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/betterspice-is-a-free-open-source-spice-circuit-simulator-50770393.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/a-growing-number-of-heists-target-cargoes-of-kit-for-data-centres-50773480.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -235,25 +187,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/betterspice-is-a-free-spice-circuit-simulator-50770393.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/show-hn-pieces-social-network-for-people-48750402.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/ascii-validation-from-25-to-114-gbs-with-simd-50769528.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/exapunks-2018-48765663.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/measuring-model-capabilities-for-pacing-the-frontier-50765700.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -277,6 +223,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/openai-mcpfs-mcp-filesystem-tools-50773105.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/ed-zitron-on-cnbc-genai-doesnt-work-and-big-tech-is-out-of-hypergrowth-ideas-48773580.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -295,19 +247,25 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/mistral-vibe-the-coding-agent-for-chonky-codebases-50774578.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/half-baked-product-48772388.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/got-pqc-50759568.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/matrix-orthogonalization-improves-memory-in-recurrent-models-48742514.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/matrix-orthogonalization-improves-memory-in-recurrent-models-48742514.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/i-have-post-quantum-depression-50772938.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -325,7 +283,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/open-source-volumetric-capture-50764457.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/binary-lifting-50773527.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/website-where-an-animated-cat-generates-your-password-50773516.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -337,7 +301,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/congress-could-put-encrypted-messaging-at-risk-in-next-weeks-defense-vote-50775540.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/google-copybara-moving-code-between-repositories-48740698.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/vagueposting-is-fueling-encryption-panic-50776154.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -349,7 +325,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/an-os-with-no-threads-the-actor-model-50758542.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/dkim-was-introduced-at-a-unlucky-time-or-happy-20-years-of-cve-2008-0166-50776787.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/ai-driven-scam-economy-persuasion-knowledge-consumer-vulnerability-empowerment-50773867.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/show-hn-scenep10node-a-handbook-of-camera-angles-shots-and-film-technique-50734761.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -367,6 +355,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/google-play-integrity-locks-out-alternative-operating-systems-50770970.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/arxivs-next-chapter-48741748.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -379,19 +373,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-50767641.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/mystery-identity-of-green-boots-climber-is-finally-solved-after-dna-test-48768336.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015-50762585.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/for-random-numbers-on-the-gpu-encrypt-a-counter-50734463.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/are-your-hardware-keys-still-safe-steelmanning-the-nsa-panic-50773634.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -415,6 +409,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/california-to-require-businesses-to-provide-customers-with-human-support-50771319.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/lightning-memory-mapped-database-manager-lmdb-10-48766598.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -433,19 +433,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/forced-colour-testing-50742755.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/commodore-64-basic-for-postgresql-48772717.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/c64-3d-first-person-game-written-in-assembly-by-an-llm-50765708.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/show-hn-ibex-a-c-engine-for-polars-and-standalone-dsl-50776426.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/the-demise-of-deno-50748207.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/why-not-rewrite-eslint-in-rust-50773224.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/ai-cyberattack-on-the-government-of-canada-has-left-defence-vulnerable-50774533.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -463,12 +475,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/no-one-should-trust-ai-to-write-their-code-50769827.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/what-broke-when-i-enabled-pqc-for-git-and-ssh-50770294.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -481,6 +487,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://synthetic-sage.github.io/trend-byte/nsa-nist-and-post-quantum-cryptography-2022-50770896.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/superpowers-6-48739459.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -488,12 +500,6 @@
   </url>
   <url>
     <loc>https://synthetic-sage.github.io/trend-byte/peertube-is-a-free-decentralized-and-federated-video-platform-48759634.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/icewind-dale-50763626.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -523,12 +529,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/i-pen-plotted-secp256k1-bitcoins-elliptic-curve-50763308.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://synthetic-sage.github.io/trend-byte/14-faster-embeddings-how-we-rebuilt-the-onnx-path-in-manticore-48770477.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -541,7 +541,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://synthetic-sage.github.io/trend-byte/our-next-chapter-thunderbird-technologies-corporation-50764602.html</loc>
+    <loc>https://synthetic-sage.github.io/trend-byte/your-attention-costs-100k-50772169.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
